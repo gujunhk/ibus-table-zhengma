@@ -21,3 +21,5 @@
 憨豆	xcaj
 鬼畜	njsz
 挂载	dbeh
+沙箱	vkmf
+沙盒	vkoa
